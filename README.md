@@ -44,7 +44,7 @@ Hyperparameters were selected strictly on validation splits of development seed 
 
 ### 2. Paired Lower-Tail Comparison: `WarmFedPer` vs `FedAvg`
 
-| Dataset | $\Delta$ Bottom-2 Macro-F1 | Seeds Improved | 95% Bootstrap CI | Wilcoxon $p$ | Holm-Adjusted $p$ |
+| Dataset | Δ Bottom-2 Macro-F1 | Seeds Improved | 95% Bootstrap CI | Wilcoxon p | Holm-Adjusted p |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | PneumoniaMNIST | `+0.0822` | `9 / 10` | `[0.0470, 0.1230]` | `0.0039` | **`0.0117`** |
 | BreastMNIST | `+0.0205` | `1 / 5` | `[0.0000, 0.0615]` | `1.0000` | `1.0000` |
@@ -68,7 +68,7 @@ Hyperparameters were selected strictly on validation splits of development seed 
 | Backbone & Features | Frozen ImageNet-pretrained ResNet-18 (`512`-d features, precomputed at `96×96`) |
 | Trainable Classifier | `512 → 128` adapter (`LayerNorm`, `ReLU`, `Dropout(0.15)`) + `128 → C` linear head |
 | Trainable Parameters (Binary) | `65,920` adapter + `258` head (`66,178` total) |
-| Clients & Heterogeneity | `5` simulated clients, Dirichlet $\alpha = 0.3$ (sensitivity: $\alpha \in \{0.1, 0.3, 1.0\}$) |
+| Clients & Heterogeneity | `5` simulated clients, Dirichlet α = 0.3 (sensitivity: α ∈ {0.1, 0.3, 1.0}) |
 | Schedule | `20` global rounds, `10` personalization rounds, `1` local epoch, batch size `64` |
 | Optimizer | `AdamW` (`lr = 1e-3`, `weight_decay = 1e-4`) for adapter methods; local `SGD` for `q-FedAvg` |
 
