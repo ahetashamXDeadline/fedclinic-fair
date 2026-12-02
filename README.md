@@ -1,9 +1,11 @@
 # FedClinic-Fair: A Lower-Tail Evaluation of Personalized Federated Learning on MedMNIST
 
-Official code and experimental results for **FedClinic-Fair**, accepted at the **29th International Conference on Computer and Information Technology (IEEE ICCIT 2026)**, Cox's Bazar, Bangladesh.
+Official code, experimental results, and Author-Accepted Manuscript for **FedClinic-Fair**, accepted at the **29th International Conference on Computer and Information Technology (IEEE ICCIT 2026)**, Cox's Bazar, Bangladesh.
 
 **Authors:** Ahetasham Shifat, Md. Ashique Anjam Rupom, and Rafia Zarin Alisha  
-**Affiliation:** Department of Computer Science and Engineering, BRAC University, Dhaka, Bangladesh
+**Affiliation:** Department of Computer Science and Engineering, BRAC University, Dhaka, Bangladesh  
+**Publication Status:** Accepted; camera-ready version submitted (awaiting conference presentation and IEEE Xplore indexing; DOI pending)  
+**Accepted Manuscript:** [FedClinic_Fair_Accepted_Manuscript.pdf](docs/FedClinic_Fair_Accepted_Manuscript.pdf)
 
 ---
 
@@ -78,6 +80,8 @@ Hyperparameters were selected strictly on validation splits of development seed 
 
 ```text
 fedclinic-fair/
+├── docs/
+│   └── FedClinic_Fair_Accepted_Manuscript.pdf   # Author-Accepted Manuscript (pre-Xplore)
 ├── notebooks/
 │   └── fedclinic_fair_experiments.ipynb   # Full Colab-ready experimental pipeline & outputs
 ├── reports/
@@ -121,9 +125,13 @@ pip install -r requirements.txt
 
 ---
 
-## Citation
+## Citation & IEEE Copyright Notice
 
-> Accepted at the **29th International Conference on Computer and Information Technology (IEEE ICCIT 2026)**. In accordance with IEEE copyright policy, the camera-ready PDF is not hosted in this repository; the IEEE Xplore link and DOI will be added upon publication.
+This paper has been accepted for presentation at the **29th International Conference on Computer and Information Technology (IEEE ICCIT 2026)** (18–20 December 2026, Cox's Bazar, Bangladesh). The camera-ready version has been submitted and is currently awaiting conference presentation and IEEE Xplore indexing; the official IEEE Xplore URL and DOI will be linked here once published.
+
+The [Author-Accepted Manuscript](docs/FedClinic_Fair_Accepted_Manuscript.pdf) is hosted in this repository in accordance with IEEE's post-acceptance self-archiving policy:
+
+> © 2026 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works.
 
 ```bibtex
 @inproceedings{shifat2026fedclinicfair,
