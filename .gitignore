@@ -1,0 +1,27 @@
+# Byte-compiled / Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.conda/
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Cached feature banks, MedMNIST downloads, and exported archives
+feature_cache/
+data/
+*.npz
+*.zip
+*.pt
+*.pth
+
+# OS metadata
+.DS_Store
+Thumbs.db
